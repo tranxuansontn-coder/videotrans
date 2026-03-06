@@ -10,13 +10,13 @@
 
     <style>
         :root {
-            --bg-color: #f8fafc;
-            --panel-bg: #ffffff;
-            --border-color: #e2e8f0;
-            --primary: #3b82f6;
-            --primary-hover: #2563eb;
-            --text-dark: #1e293b;
-            --text-muted: #64748b;
+            --bg-color: #0f172a;
+            --panel-bg: #1e293b;
+            --border-color: #334155;
+            --primary: #c01a0a;
+            --primary-hover: #9e1508;
+            --text-dark: #f8fafc;
+            --text-muted: #94a3b8;
         }
 
         * {
@@ -145,6 +145,28 @@
             overflow: hidden;
             flex: 1;
             min-height: 200px;
+            box-shadow: inset 0 0 40px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--panel-bg);
+            border-top: 1px solid var(--border-color);
+            padding: 1.5rem 2rem;
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: auto;
+        }
+
+        .footer-brand {
+            font-weight: 700;
+            color: var(--primary);
+            letter-spacing: 0.5px;
         }
 
         video {
@@ -307,7 +329,18 @@
 <body>
 
     <div class="navbar">
-        <h1><i class="fa-solid fa-photo-film"></i> Video-to-Text Transcriber (Gemini API)</h1>
+        <div style="display: flex; align-items: center; gap: 1rem;">
+            <div
+                style="background: var(--primary); color: #fff; padding: 0.2rem 0.6rem; border-radius: 4px; font-weight: 900; font-size: 1.2rem; box-shadow: 0 0 15px rgba(192, 26, 10, 0.4);">
+                TS</div>
+            <h1 style="color: #fff; font-weight: 800; letter-spacing: -0.5px;"><span style="color: var(--primary);">TS
+                    GLOBAL</span> <span
+                    style="font-weight: 300; font-size: 0.8em; color: var(--text-muted); margin-left: 0.5rem;">| Video
+                    Transcriber</span></h1>
+        </div>
+        <div class="status-badge ready">
+            <i class="fa-solid fa-circle-check"></i> PRO Edition
+        </div>
     </div>
 
     <div class="container">
@@ -378,6 +411,11 @@
             </div>
         </div>
     </div>
+    <footer>
+        <div>Phần mềm được thiết kế và phát triển bởi <span class="footer-brand">Sếp Sơn</span></div>
+        <div style="color: var(--border-color)">|</div>
+        <div>&copy; 2026 <span style="font-weight: 600;">TS GLobal Group</span></div>
+    </footer>
 
     <script>
         // Elements
