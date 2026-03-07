@@ -731,6 +731,7 @@
                         <option value="transcribe">Chép lời (Giữ nguyên ngôn ngữ gốc)</option>
                         <option value="translate_vi">Dịch → Tiếng Việt</option>
                         <option value="translate_en">Dịch → Tiếng Anh</option>
+                        <option value="translate_fil">Dịch → Tiếng Philippines</option>
                     </select>
                 </div>
                 <div class="progress-bar-container" id="progressBarContainer">
@@ -1035,6 +1036,8 @@
                     prompt = `Dịch toàn bộ nội dung video sang tiếng Anh. Ngôn ngữ nguồn: ${language}. Trả về văn bản thô, chia đoạn hợp lý. Không thêm giải thích.`;
                 } else if (task === 'translate_vi') {
                     prompt = `Dịch toàn bộ nội dung video sang tiếng Việt. Ngôn ngữ nguồn: ${language}. Trả về văn bản thô, chia đoạn hợp lý. Không thêm giải thích.`;
+                } else if (task === 'translate_fil') {
+                    prompt = `Translate all spoken content in this video into Filipino (Tagalog). Source language: ${language}. Return plain text only, with natural paragraph breaks. Do not add any explanations or notes.`;
                 }
 
                 const generateRes = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${apiKey}`, {
